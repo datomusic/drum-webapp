@@ -6,7 +6,7 @@ services:
     container_name: drum-webapp
     restart: unless-stopped
     ports:
-      - "3001:3001"
+      - "127.0.0.1:3001:3001"
     environment:
       - NODE_ENV=production
     healthcheck:
